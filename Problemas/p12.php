@@ -14,4 +14,4 @@ class Esfera {
 $raio = 6;
 $esfera = new Esfera($raio);
 $area = $esfera->calcularAreaSuperficie();
-?>
+echo "A area da superficie da espera com raio $raio é: " . $area . " metros quadrados.<br>";
